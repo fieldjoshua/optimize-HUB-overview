@@ -79,6 +79,14 @@ optimize_HUB is an AI-powered engine that sits on top of your existing tools and
 
 **Agent Network** — Five specialized domain agents, each with defined responsibilities and boundaries, coordinated by a central director. The system dispatches by domain, not by complexity.
 
+## Architecture
+
+[View full architecture diagram](architecture.png)
+
+[![optimize_HUB Architecture](architecture.png)](architecture.png)
+
+The system processes every query through six stages: initialization, privacy/security gating, query classification, context diffusion, agentic action, and output synthesis. The Director orchestrates the full pipeline, dispatching to domain-specific agents and assembling results.
+
 ## Status
 
 | | |
